@@ -1,0 +1,18 @@
+=== Операція: Переведення у UPPERCASE ===
+GONE ARE THE DAYS WHEN C# WAS TIED TO A SINGLE OS.
+WITH .NET, YOU CAN BUILD FOR WINDOWS, LINUX, AND MACOS WITH ONE UNIFIED CODEBASE.
+WRITE ONCE, RUN EVERYWHERE, AND NEVER LOOK BACK.
+PD23
+
+=== Операція: Підрахунок символів ===
+Рядок: "Gone are the days when C# was tied to a single OS." | Кількість символів: 50
+Рядок: "With .NET, you can build for Windows, Linux, and macOS with one unified codebase." | Кількість символів: 81
+Рядок: "Write once, run everywhere, and never look back." | Кількість символів: 48
+Рядок: "PD23" | Кількість символів: 4
+
+=== Операція: Підрахунок слів ===
+Рядок: "Gone are the days when C# was tied to a single OS." | Кількість слів: 12
+Рядок: "With .NET, you can build for Windows, Linux, and macOS with one unified codebase." | Кількість слів: 14
+Рядок: "Write once, run everywhere, and never look back." | Кількість слів: 8
+Рядок: "PD23" | Кількість слів: 1
+
